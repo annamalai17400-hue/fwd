@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4c1;
+        }
+
+        header {
+            background: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1f2937;
+        }
+
+        .skills ul {
+            padding-left: 20px;
+        }
+
+        .project-card {
+            background: #e5e7eb;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        .video {
+            text-align: center;
+        }
+
+        video {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: #1f2937;
+            color: white;
+            padding: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Annamalai M</h1>
+        <p>Embedded System</p>
+    </header>
+
+    <section class="about">
+        <img src="profile.jpeg" alt="Profile Photo">
+        <div>
+            <h2>About Me</h2>
+            <p>
+                I am a passionate with strong knowledge in 
+                embedded system.I enjoy building scalable 
+                applications and solving real-world problems.
+            </p>
+        </div>
+    </section>
+
+    <section class="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>VLSI Design</li>
+            <li>Embedded system</li>
+            <li>Digital Electronics & Analog electronics</li>
+            <li>Microcontroller & Microprocessor</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>Portfolio Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p> Web Application using HTML, CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>GSM Intergated with Smart Waste Tracking System.</p>
+        </div>
+
+    </section>
+
+    <section class="video">
+        <h2>Introduction Video</h2>
+        <video controls>
+            <source src="intro.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <footer>
+        <p>© 2026 Annamalai M | Email: annamalai17400@gmail.com</p>
+    </footer>
+
+</body>
+</html>
